@@ -1,0 +1,17 @@
+C:\Users\djord\OneDrive\Radna površina\⠀\Programiranje\DjordjeMaturski\bin\Debug\netcoreapp3.1\DjordjeMaturski.exe
+C:\Users\djord\OneDrive\Radna površina\⠀\Programiranje\DjordjeMaturski\bin\Debug\netcoreapp3.1\DjordjeMaturski.deps.json
+C:\Users\djord\OneDrive\Radna površina\⠀\Programiranje\DjordjeMaturski\bin\Debug\netcoreapp3.1\DjordjeMaturski.runtimeconfig.json
+C:\Users\djord\OneDrive\Radna površina\⠀\Programiranje\DjordjeMaturski\bin\Debug\netcoreapp3.1\DjordjeMaturski.runtimeconfig.dev.json
+C:\Users\djord\OneDrive\Radna površina\⠀\Programiranje\DjordjeMaturski\bin\Debug\netcoreapp3.1\DjordjeMaturski.dll
+C:\Users\djord\OneDrive\Radna površina\⠀\Programiranje\DjordjeMaturski\bin\Debug\netcoreapp3.1\DjordjeMaturski.pdb
+C:\Users\djord\OneDrive\Radna površina\⠀\Programiranje\DjordjeMaturski\obj\Debug\netcoreapp3.1\DjordjeMaturski.csproj.AssemblyReference.cache
+C:\Users\djord\OneDrive\Radna površina\⠀\Programiranje\DjordjeMaturski\obj\Debug\netcoreapp3.1\DjordjeMaturski.Form1.resources
+C:\Users\djord\OneDrive\Radna površina\⠀\Programiranje\DjordjeMaturski\obj\Debug\netcoreapp3.1\DjordjeMaturski.csproj.GenerateResource.cache
+C:\Users\djord\OneDrive\Radna površina\⠀\Programiranje\DjordjeMaturski\obj\Debug\netcoreapp3.1\DjordjeMaturski.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\djord\OneDrive\Radna površina\⠀\Programiranje\DjordjeMaturski\obj\Debug\netcoreapp3.1\DjordjeMaturski.AssemblyInfoInputs.cache
+C:\Users\djord\OneDrive\Radna površina\⠀\Programiranje\DjordjeMaturski\obj\Debug\netcoreapp3.1\DjordjeMaturski.AssemblyInfo.cs
+C:\Users\djord\OneDrive\Radna površina\⠀\Programiranje\DjordjeMaturski\obj\Debug\netcoreapp3.1\DjordjeMaturski.csproj.CoreCompileInputs.cache
+C:\Users\djord\OneDrive\Radna površina\⠀\Programiranje\DjordjeMaturski\obj\Debug\netcoreapp3.1\DjordjeMaturski.dll
+C:\Users\djord\OneDrive\Radna površina\⠀\Programiranje\DjordjeMaturski\obj\Debug\netcoreapp3.1\DjordjeMaturski.pdb
+C:\Users\djord\OneDrive\Radna površina\⠀\Programiranje\DjordjeMaturski\obj\Debug\netcoreapp3.1\DjordjeMaturski.genruntimeconfig.cache
+C:\Users\djord\OneDrive\Radna površina\⠀\Programiranje\DjordjeMaturski\obj\Debug\netcoreapp3.1\DjordjeMaturski.Properties.Resources.resources
